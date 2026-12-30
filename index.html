@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Gavin Jiang | Software, AI &amp; Embedded Engineering</title>
-    <meta name="description" content="Gavin Jiang is a USC M.S. Computer Science student with experience in software engineering, retrieval-augmented AI, SerDes test automation, and embedded sensor systems." />
+    <meta name="description" content="Gavin Jiang's software, AI, and embedded systems portfolio. Explore a Minecraft reinforcement learning agent, local AI tools, CUDA kernels, and sensor research." />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -13,14 +13,14 @@
 </head>
 <body class="page">
     <header class="nav-bar">
-        <div class="brand">
+        <a class="brand" href="#top" aria-label="GJ Gavin Jiang, back to top">
             <span class="brand-mark">GJ</span>
             <span class="brand-text">Gavin Jiang</span>
-        </div>
+        </a>
         <nav class="nav-links" aria-label="Main navigation">
+            <a href="#projects">Projects</a>
             <a href="#research">Research</a>
             <a href="#experience">Experience</a>
-            <a href="#projects">Projects</a>
             <a href="#skills">Skills</a>
             <a href="#contact">Contact</a>
         </nav>
@@ -30,20 +30,150 @@
         <section class="hero" id="top">
             <div class="hero-content">
                 <p class="eyebrow">Software · AI · Embedded Systems</p>
-                <h1>Hi, I'm <span class="highlight">Gavin Jiang</span>. I build practical software, AI tools, and embedded data systems.</h1>
-                <p class="lede">M.S. in Computer Science at the University of Southern California, expected May 2027. B.S. in Computer Science with a Mathematics minor from Santa Clara University, Magna Cum Laude, March 2024.</p>
-                <p class="lede">My experience spans legal intake and retrieval at Beshton, ML-driven SerDes test automation at Infinera, and sensor networking research at EPIC IoT.</p>
+                <h1>Hi, I'm <span class="highlight">Gavin Jiang</span>.</h1>
+                <p class="intro">I build AI tools that show their sources. My work ranges from a small claims checklist linked to court instructions to a Yu-Gi-Oh! assistant that cites the rulebook.</p>
+                <p class="lede">I'm pursuing an M.S. in Computer Science at the University of Southern California, with graduation expected in May 2027. I graduated magna cum laude from Santa Clara University in March 2024 with a B.S. in Computer Science and a minor in Mathematics.</p>
 
                 <div class="cta-row">
-                    <a class="btn primary" href="https://www.linkedin.com/in/gavin-jiang-010b4b25a/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
-                    <a class="btn ghost" href="https://github.com/MistaEO/" target="_blank" rel="noopener noreferrer">View GitHub</a>
+                    <a class="btn primary" href="#projects">View projects <span aria-hidden="true">↓</span></a>
+                    <a class="btn ghost" href="https://github.com/MistaEO/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="btn ghost" href="https://www.linkedin.com/in/gavin-jiang-010b4b25a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 </div>
             </div>
             <div class="hero-portrait">
                 <div class="portrait-frame">
-                    <img src="GavinCasualPortrait.JPG" alt="Portrait of Gavin Jiang" />
+                    <img src="GavinCasualPortrait.JPG" width="6000" height="4000" alt="Portrait of Gavin Jiang" />
                 </div>
             </div>
+        </section>
+
+        <section class="section" id="projects" aria-labelledby="projects-title">
+            <div class="section-header project-heading">
+                <div>
+                    <p class="eyebrow">Portfolio</p>
+                    <h2 id="projects-title">Current projects</h2>
+                </div>
+                <nav class="project-links" aria-label="More projects">
+                    <a href="#inference">ML inference <span aria-hidden="true">↓</span></a>
+                    <a href="#completed-projects">Completed projects <span aria-hidden="true">↓</span></a>
+                </nav>
+            </div>
+            <div class="card-grid">
+                <article class="card project">
+                    <h3>Live Multilingual Transcription</h3>
+                    <div class="stack">Python · PipeWire · faster-whisper</div>
+                    <p>I'm building a Linux app to caption shows in their original language. I want to run Whisper on a laptop CPU and let viewers revisit or bookmark a line without pausing playback.</p>
+                    <div class="project-footer"><span class="status">In development</span></div>
+                </article>
+                <article class="card project">
+                    <h3>AI Yu-Gi-Oh! Judge</h3>
+                    <div class="stack">FastAPI · Qwen3 · ChromaDB · SQLite</div>
+                    <p>This local rules assistant combines BM25 keyword search with vector search to find relevant passages. The API checks Qwen3's citations against the passages it retrieved for each question.</p>
+                    <div class="project-footer">
+                        <a class="card-link" href="https://github.com/MistaEO/YGOAIJudge" target="_blank" rel="noopener noreferrer" aria-label="View code for AI Yu-Gi-Oh! Judge on GitHub">View code <span aria-hidden="true">↗&#xfe0e;</span></a>
+                    </div>
+                </article>
+                <article class="card project">
+                    <h3>DuelMath</h3>
+                    <div class="stack">TypeScript · React</div>
+                    <p>How often will you draw the cards you need? Import a deck or build one to check the odds. DuelMath uses combinatorics to avoid generating all 658,008 five-card hands in a 40-card deck.</p>
+                    <div class="project-footer">
+                        <a class="card-link" href="https://duelmath.vercel.app/" target="_blank" rel="noopener noreferrer">Try DuelMath <span aria-hidden="true">↗&#xfe0e;</span></a>
+                        <a class="source-link" href="https://github.com/MistaEO/DuelMath" target="_blank" rel="noopener noreferrer" aria-label="View code for DuelMath on GitHub">View code <span aria-hidden="true">↗&#xfe0e;</span></a>
+                    </div>
+                </article>
+            </div>
+
+            <section class="project-group" id="inference" aria-labelledby="inference-title">
+                <h2 id="inference-title">ML inference and validation</h2>
+                <div class="card-grid">
+                    <article class="card project">
+                        <h3>CUDA RMSNorm Operator</h3>
+                        <div class="stack">C++ · CUDA · PyTorch</div>
+                        <p>I fused row reduction, normalization, and scaling in one CUDA kernel for PyTorch. It squares FP16 inputs in FP32 to avoid overflow.</p>
+                        <p class="result">I checked a CPU simulation against a float64 reference across <strong>56 combinations of shape and data type</strong>.</p>
+                    </article>
+                    <article class="card project">
+                        <h3>Digit Classifier &amp; ONNX Validation</h3>
+                        <div class="stack">Python · PyTorch · ONNX Runtime</div>
+                        <p>I trained a convolutional network on 1,181 handwritten digits and reserved 256 for calibration. I exported the model to ONNX in FP32, FP16, and mixed INT8.</p>
+                        <p class="result">On CPU, PyTorch and all three exports scored <strong>96.39% accuracy</strong> (347 of 360 held-out digits).</p>
+                    </article>
+                    <article class="card project">
+                        <h3>TensorRT Inference Harness</h3>
+                        <div class="stack">C++17 · TensorRT · CUDA</div>
+                        <p>This C++ runner benchmarks the digit classifier across batch sizes and precisions. It measures latency per batch separately from sustained throughput.</p>
+                        <p class="result">I compiled the runner against TensorRT headers and tested <strong>batch padding and percentiles</strong> on CPU.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="project-group" id="completed-projects" aria-labelledby="completed-title">
+                <h2 id="completed-title">Completed projects</h2>
+                <div class="card-grid">
+                    <article class="card project">
+                        <h3>Minecraft Hierarchical RL Agent</h3>
+                        <div class="stack">Python · PyTorch · Gymnasium · Mineflayer</div>
+                        <p>I connected our team's agent to 28 Minecraft actions over WebSockets. I used step-level F1 and edit distance to tell when a plan skipped a step or put actions in the wrong order.</p>
+                        <p>In one run per condition, our DQN agent crafted a diamond pickaxe in 1,247 steps with language model guidance and 1,443 steps without it.</p>
+                        <div class="project-footer">
+                            <a class="card-link" href="https://github.com/MistaEO/UnifiedMinecraftHRL" target="_blank" rel="noopener noreferrer" aria-label="View code for Minecraft Hierarchical RL Agent on GitHub">View code <span aria-hidden="true">↗&#xfe0e;</span></a>
+                        </div>
+                    </article>
+                    <article class="card project">
+                        <h3>SmallClaimsRAG</h3>
+                        <div class="stack">Python · FastAPI · Pydantic · ChromaDB</div>
+                        <p>I built a prototype that turns a description of a California small claims dispute into a preparation checklist. Users can correct the facts it extracts before generating a report.</p>
+                        <p>Rules flag missing facts and select forms. The model explains the results using court sources. If validation fails, the service can still produce a checklist from the rules alone.</p>
+                        <div class="project-footer">
+                            <a class="card-link" href="https://github.com/MistaEO/SmallClaimsRAG" target="_blank" rel="noopener noreferrer" aria-label="View code for the SmallClaimsRAG prototype on GitHub">View code <span aria-hidden="true">↗&#xfe0e;</span></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="project-list">
+                    <article class="project">
+                        <div>
+                            <h3>Esports Event Manager</h3>
+                            <div class="stack">Python · Django · SQLite</div>
+                        </div>
+                        <p>Organizers can create and edit tournaments with the forms I built. Players can filter the schedule to see which events their team has entered.</p>
+                        <a class="card-link" href="https://github.com/JoshAtre/esports-event-manager" target="_blank" rel="noopener noreferrer" aria-label="View code for Esports Event Manager on GitHub">View code <span aria-hidden="true">↗&#xfe0e;</span></a>
+                    </article>
+                    <article class="project">
+                        <div>
+                            <h3>Part-of-Speech Tagger</h3>
+                            <div class="stack">Python · NumPy</div>
+                        </div>
+                        <p>Is “book” a noun or a verb? I trained a hidden Markov model and used Viterbi decoding to pick the most likely tags for a whole sentence.</p>
+                        <span class="meta">USC coursework</span>
+                    </article>
+                    <article class="project">
+                        <div>
+                            <h3>Image Color Quantization</h3>
+                            <div class="stack">Python · NumPy</div>
+                        </div>
+                        <p>I used K-means clustering to learn a small palette from an image, then replaced each pixel with the nearest color in that palette.</p>
+                        <span class="meta">USC coursework</span>
+                    </article>
+                    <article class="project">
+                        <div>
+                            <h3>TCP Chat Server</h3>
+                            <div class="stack">Rust · Tokio</div>
+                        </div>
+                        <p>Each connection runs in its own asynchronous task. A broadcast channel relays messages to the other clients without echoing them back to the sender.</p>
+                        <a class="card-link" href="https://github.com/MistaEO/CSCI169/tree/main/Project/project_part3" target="_blank" rel="noopener noreferrer" aria-label="View code for TCP Chat Server on GitHub">View code <span aria-hidden="true">↗&#xfe0e;</span></a>
+                    </article>
+                    <article class="project">
+                        <div>
+                            <h3>YGOToolboxBot</h3>
+                            <div class="stack">Python · Discord API</div>
+                        </div>
+                        <p>This Discord bot looks up Yu-Gi-Oh! cards by name or picks one at random, then posts the artwork, card text, and a database link in chat.</p>
+                        <a class="card-link" href="https://github.com/MistaEO/YGOToolboxBot" target="_blank" rel="noopener noreferrer" aria-label="View code for YGOToolboxBot on GitHub">View code <span aria-hidden="true">↗&#xfe0e;</span></a>
+                    </article>
+                </div>
+            </section>
         </section>
 
         <section class="section" id="research">
@@ -57,9 +187,10 @@
                         <h3>DOxy: A Dissolved Oxygen Monitoring System</h3>
                         <span class="tag">Researcher @ EPIC IoT Lab</span>
                     </div>
-                    <p>Developed regression models to estimate dissolved oxygen from experimental infrared and dissolved-oxygen measurements, alongside data pipelines for oxygen-sensing devices.</p>
-                    <div class="meta">
-                        <a href="https://www.mdpi.com/1424-8220/24/10/3253" target="_blank" rel="noopener noreferrer">Read the publication in Sensors (2024)</a>
+                    <p>I compared regression models for estimating dissolved oxygen from infrared measurements across 800 samples. Our team published the sensor design and results in <em>Sensors</em> in 2024.</p>
+                    <div class="meta research-links">
+                        <a href="https://www.mdpi.com/1424-8220/24/10/3253" target="_blank" rel="noopener noreferrer">Read the paper <span aria-hidden="true">↗&#xfe0e;</span></a>
+                        <a href="https://github.com/MistaEO/DOxyNotebooks" target="_blank" rel="noopener noreferrer">View the notebook <span aria-hidden="true">↗&#xfe0e;</span></a>
                     </div>
                 </article>
                 <article class="card">
@@ -67,7 +198,7 @@
                         <h3>Hydration Automation</h3>
                         <span class="tag">IoT Researcher @ EPIC IoT Lab</span>
                     </div>
-                    <p>Developed an API between the network and link layers of the protocol stack for Hydration Automation stations, with bidirectional sensor-data pipelines and the AB energy-aware networking protocol.</p>
+                    <p>I wrote an API connecting the network and data link layers of automated hydration stations. I also implemented the energy-aware AB protocol and built pipelines that carry sensor data in both directions.</p>
                     <div class="meta">
                         <span>Protocol APIs · Sensor data pipelines · Energy-aware networking</span>
                     </div>
@@ -78,7 +209,7 @@
         <section class="section" id="experience">
             <div class="section-header">
                 <p class="eyebrow">Experience</p>
-                <h2>Industry and research engineering experience</h2>
+                <h2>Industry and research roles</h2>
             </div>
             <div class="card-grid">
                 <article class="card">
@@ -86,9 +217,9 @@
                         <h3>AI Engineering Intern - Beshton</h3>
                         <span class="tag">Mountain View, CA | Jul 2026 - Sep 2026</span>
                     </div>
-                    <p>Built a natural-language intake workflow that converts legal case descriptions into structured data, identifies missing information and required forms, and incorporates filing limits and procedural constraints.</p>
+                    <p>I integrated small claims intake into WinWinLaw. Users could review and correct extracted facts before the system prepared a report for one of three dispute types.</p>
                     <div class="meta">
-                        <span>Developed a RAG pipeline to ingest and retrieve information from official, vetted legal sources.</span>
+                        <span>I reused embeddings for unchanged court documents and kept each report tied to one verified index version so its citations stayed consistent during updates.</span>
                     </div>
                 </article>
                 <article class="card">
@@ -96,9 +227,9 @@
                         <h3>Software Engineer Intern - Infinera</h3>
                         <span class="tag">Sunnyvale, CA | Jun 2025 - Aug 2025</span>
                     </div>
-                    <p>Built parsers, visualizations, and reports for high-speed SerDes DFE test logs, comparing bit-error rate (BER) and eye-opening monitor (EOM) measurements across tap settings, voltages, and test configurations.</p>
+                    <p>My Python tool generated per-lane reports from SerDes test logs spanning 24 hours or more. Engineers could compare bit error rates and eye openings across equalizer settings, voltages, and temperatures.</p>
                     <div class="meta">
-                        <span>Implemented an automated ML-driven testing pipeline to optimize SerDes settings and minimize BER.</span>
+                        <span>I used regression to predict error rates at untested settings and prioritize the next hardware tests.</span>
                     </div>
                 </article>
                 <article class="card">
@@ -106,123 +237,10 @@
                         <h3>Researcher - EPIC IoT</h3>
                         <span class="tag">Santa Clara, CA | Jan 2023 - Jun 2024</span>
                     </div>
-                    <p>Implemented embedded Wi-Fi communication for T2 Whispernodes using ESP8266-01 modules and Arduino-compatible boards to relay sensor measurements.</p>
+                    <p>I programmed T2 Whispernodes to relay sensor readings over Wi-Fi using ESP8266-01 modules and Arduino-compatible boards.</p>
                     <div class="meta">
-                        <span>Built protocol APIs, energy-aware networking, and bidirectional data pipelines for Hydration Automation and dissolved oxygen monitoring.</span>
+                        <span>I worked on energy-aware networking for hydration stations and co-authored the DOxy paper on dissolved oxygen monitoring.</span>
                     </div>
-                </article>
-            </div>
-        </section>
-
-        <section class="section" id="projects">
-            <div class="section-header">
-                <p class="eyebrow">Projects</p>
-                <h2>Selected software and AI projects</h2>
-            </div>
-            <div class="card-grid">
-                <article class="card">
-                    <a class="card-link" href="https://github.com/MistaEO/UnifiedMinecraftHRL" target="_blank" rel="noopener noreferrer" aria-label="Open HRL Minecraft Agent repository">
-                        <div class="card-header">
-                            <h3>HRL Minecraft Agent</h3>
-                            <div class="tag-row">
-                                <span class="pill">Python</span><span class="pill">PyTorch</span>
-                            </div>
-                        </div>
-                        <p>Implemented a hierarchical reinforcement learning framework that connects a Mineflayer bot to a Python training backend, with reusable macro-actions, structured game-state observations, and tech-tree rewards.</p>
-                        <div class="meta">DQN/PPO training and reasoning-path evaluation against reference paths · Feb 2026 - Jun 2026</div>
-                    </a>
-                </article>
-                <article class="card">
-                    <a class="card-link" href="https://github.com/MistaEO/YGOAIJudge" target="_blank" rel="noopener noreferrer" aria-label="Open AI Yu-Gi-Oh! Judge repository">
-                        <div class="card-header">
-                            <h3>AI Yu-Gi-Oh! Judge</h3>
-                            <div class="tag-row">
-                                <span class="pill">Python</span><span class="pill">FastAPI</span><span class="pill">RAG</span><span class="pill">Ollama</span>
-                            </div>
-                        </div>
-                        <p>Built a local rules assistant using Qwen3 8B through Ollama, ChromaDB vector search, and BM25 keyword retrieval. A SQLite/FTS5 cache stores card information fetched on demand from YGOPRODeck.</p>
-                        <div class="meta">FastAPI returns structured judge-slip JSON; a citation guard removes references absent from the retrieved context. · Dec 2025 - Present</div>
-                    </a>
-                </article>
-                <article class="card">
-                    <a class="card-link" href="https://duelmath.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open DuelMath live app">
-                        <div class="card-header">
-                            <h3>DuelMath</h3>
-                            <div class="tag-row">
-                                <span class="pill">TypeScript</span><span class="pill">React.js</span><span class="pill">HTML/CSS</span>
-                            </div>
-                        </div>
-                        <p>Developed a React and TypeScript app with a deck builder and mathematical tools for Yu-Gi-Oh! players, including multivariate hypergeometric calculations for opening-hand probabilities.</p>
-                        <div class="meta">Dec 2025 - Present · Open live app</div>
-                    </a>
-                    <div class="meta">
-                        <a href="https://github.com/MistaEO/DuelMath" target="_blank" rel="noopener noreferrer">View DuelMath source</a>
-                    </div>
-                </article>
-            </div>
-
-            <div class="section-header project-group">
-                <h3>Current engineering work</h3>
-                <p class="lede">Projects in progress since October 2026. The descriptions below outline their scope; benchmark and verification results are not yet published here.</p>
-            </div>
-            <div class="card-grid">
-                <article class="card">
-                    <div class="card-header">
-                        <h4>CUDA RMSNorm Operator</h4>
-                        <span class="tag">In progress | Oct 2026 - Present</span>
-                        <div class="tag-row">
-                            <span class="pill">C++</span><span class="pill">CUDA</span><span class="pill">PyTorch</span>
-                        </div>
-                    </div>
-                    <p>Scope: a fused RMSNorm operator with PyTorch integration, FP32/FP16 correctness checks across input shapes, and synchronized latency and memory-bandwidth comparisons against eager and compiled PyTorch.</p>
-                </article>
-                <article class="card">
-                    <div class="card-header">
-                        <h4>TensorRT Inference Optimization</h4>
-                        <span class="tag">In progress | Oct 2026 - Present</span>
-                        <div class="tag-row">
-                            <span class="pill">C++</span><span class="pill">PyTorch</span><span class="pill">ONNX</span><span class="pill">TensorRT</span>
-                        </div>
-                    </div>
-                    <p>Scope: a PyTorch-to-ONNX-to-TensorRT classifier workflow comparing FP32, FP16, and calibrated INT8 accuracy and performance, with a C++ runner for p50/p95 latency, throughput, and GPU-memory measurements.</p>
-                </article>
-                <article class="card">
-                    <div class="card-header">
-                        <h4>RTL Verification Environment</h4>
-                        <span class="tag">In progress | Oct 2026 - Present</span>
-                        <div class="tag-row">
-                            <span class="pill">SystemVerilog</span><span class="pill">UVM</span>
-                        </div>
-                    </div>
-                    <p>Scope: a parameterized FIFO and UVM environment with constrained-random sequences, a scoreboard, assertions, and functional coverage for reset, full/empty boundaries, simultaneous reads/writes, and pointer wraparound.</p>
-                </article>
-            </div>
-
-            <div class="section-header project-group">
-                <h3>Earlier software projects</h3>
-            </div>
-            <div class="card-grid">
-                <article class="card">
-                    <a class="card-link" href="https://github.com/JoshAtre/esports-event-manager" target="_blank" rel="noopener noreferrer" aria-label="Open Esports Team Management App repository">
-                        <div class="card-header">
-                            <h4>Esports Team Management App</h4>
-                            <div class="tag-row">
-                                <span class="pill">Django</span><span class="pill">SQLite</span><span class="pill">HTML/CSS</span>
-                            </div>
-                        </div>
-                        <p>Django web app with models for teams and player rosters, dated events, and team event registration, backed by SQLite.</p>
-                    </a>
-                </article>
-                <article class="card">
-                    <a class="card-link" href="https://github.com/MistaEO/YGOToolboxBot" target="_blank" rel="noopener noreferrer" aria-label="Open YGOToolboxBot repository">
-                        <div class="card-header">
-                            <h4>YGOToolboxBot</h4>
-                            <div class="tag-row">
-                                <span class="pill">Python</span><span class="pill">Discord API</span>
-                            </div>
-                        </div>
-                        <p>Python Discord bot that retrieves named or random cards from the YGOPRODeck API and displays card descriptions, artwork, and database links in rich embeds.</p>
-                    </a>
                 </article>
             </div>
         </section>
@@ -235,17 +253,17 @@
             <div class="card-grid">
                 <article class="card">
                     <div class="card-header"><h3>Software engineering</h3></div>
-                    <p>Python, C/C++, TypeScript/JavaScript, SQL, and Rust; React, Django, and FastAPI.</p>
-                    <div class="meta">APIs · Structured data workflows · Linux/Bash · Docker</div>
+                    <p>Python, C/C++, Java, TypeScript, JavaScript, SQL, and Rust. I build web applications with React, Django, and FastAPI.</p>
+                    <div class="meta">PostgreSQL · SQLite · WebSockets · Linux · Docker</div>
                 </article>
                 <article class="card">
                     <div class="card-header"><h3>AI and machine learning</h3></div>
-                    <p>PyTorch, TensorFlow, and scikit-learn; retrieval-augmented generation, regression, classification, and reinforcement learning.</p>
-                    <div class="meta">Model evaluation · Hybrid retrieval · Sensor-data modeling</div>
+                    <p>PyTorch, TensorFlow, and scikit-learn for classification, regression, and reinforcement learning. Hybrid retrieval and model evaluation.</p>
+                    <div class="meta">CUDA · ONNX Runtime · TensorRT · ChromaDB</div>
                 </article>
                 <article class="card">
                     <div class="card-header"><h3>Embedded systems and hardware testing</h3></div>
-                    <p>C/C++, Verilog, and ARM Assembly; ESP8266-01 modules, Arduino-compatible boards, Wi-Fi, and protocol stacks.</p>
+                    <p>C/C++, Verilog, and ARM assembly. Experience with ESP8266-01 modules, Arduino-compatible boards, Wi-Fi, and protocol stacks.</p>
                     <div class="meta">SerDes DFE testing · BER/EOM analysis · Sensor data pipelines</div>
                 </article>
             </div>
